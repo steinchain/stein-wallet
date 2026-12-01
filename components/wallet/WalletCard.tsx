@@ -77,7 +77,7 @@ export default function WalletCard() {
   return (
     <div id="wallet" className="w-full scroll-mt-6">
       <div className="mb-3 inline-flex items-center gap-2 rounded-full border border-slate-800 bg-slate-900/70 px-3 py-1 font-mono text-[11px] text-slate-400">
-        {network.label} · FN-DSA-512 (draft FIPS 206)
+        {network.label} · FN-DSA-512 (ahead of FIPS 206)
       </div>
       <div className="rounded-2xl border border-slate-800 bg-slate-900/60 p-4 shadow-2xl shadow-black/40">
         {!ready ? (

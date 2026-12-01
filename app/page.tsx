@@ -32,7 +32,7 @@ const FAQ: { q: string; a: string }[] = [
   },
   {
     q: 'What does post-quantum mean here?',
-    a: 'Every signature on Stein Chain uses a scheme designed to resist quantum computers. This wallet signs with FN-DSA-512 as specified in the draft of FIPS 206, which Stein adopted ahead of the final standard. Its signatures are 666 bytes.',
+    a: 'Every signature on Stein Chain uses a scheme designed to resist quantum computers. This wallet signs with FN-DSA-512 as specified by Falcon, which Stein adopted ahead of FIPS 206; NIST has not yet published that standard. Its signatures are 666 bytes.',
   },
   {
     q: 'Why was my first transfer bigger?',

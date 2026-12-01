@@ -3,8 +3,8 @@
 A browser wallet for [Stein Chain](https://github.com/steinchain/stein-chain),
 the post-quantum layer-1. Create or import an account, see its balance and
 activity, send STEIN and tokens, and swap one asset for another through a
-liquidity pool. Everything is signed in the browser with FN-DSA-512 (draft
-FIPS 206), the default scheme for Stein account keys.
+liquidity pool. Everything is signed in the browser with FN-DSA-512 (Falcon,
+ahead of FIPS 206), the default scheme for Stein account keys.
 
 Non-custodial and serverless: the key is generated and kept in the browser,
 encrypted under a passphrase, and the app is static files. There are no server
@@ -48,7 +48,7 @@ address hash, the transaction encoding, the signed message and the signature.
 It follows `stein-crypto` and `stein-types` in stein-chain.
 
 - `fn-dsa` is pinned to exactly 0.4.0, as in stein-chain: scheme tag 3 means
-  that draft of FN-DSA, so the wallet must sign with the version the chain
+  that implementation of FN-DSA, so the wallet must sign with the version the chain
   verifies with. Do not upgrade it here unless stein-chain adds a new scheme.
 - `npm test` checks seed-to-address against values printed by
   `stein address`, and the transfer's size, fee and layout.
